@@ -1,0 +1,11 @@
+[
+  'Laptop',
+  'Automation Product',
+  'Automation Product',
+  'Automation Product',
+  'Automation Product',
+  'ADIDAS ORIGINAL',
+  'ZARA COAT 3',
+  'iphone 13 pro'
+]
+ | 698d876648d62064b2ffc81b | 
